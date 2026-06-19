@@ -4,33 +4,27 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Stuudyのプライバシーポリシー。アプリが取り扱うデータ、iCloud同期、権限、外部サービスについて説明します。">
-  <meta name="theme-color" content="#f2f3ec">
+  <meta name="theme-color" content="#ffffff">
   <title>Stuudy プライバシーポリシー</title>
   <style>
     :root {
       color-scheme: light dark;
-      --canvas: #f2f3ec;
-      --paper: #fffdf4;
-      --ink: #171a17;
-      --quiet: #656a63;
-      --line: rgba(23, 26, 23, 0.13);
-      --accent: #76b82a;
-      --accent-soft: rgba(118, 184, 42, 0.14);
-      --blue: #2e66d5;
-      --shadow: 0 18px 55px rgba(31, 38, 28, 0.08);
+      --background: #ffffff;
+      --text: #202124;
+      --muted: #666666;
+      --line: #dddddd;
+      --link: #2457a7;
+      --table-header: #f5f5f5;
     }
 
     @media (prefers-color-scheme: dark) {
       :root {
-        --canvas: #0e100f;
-        --paper: #1a1e1a;
-        --ink: #eef1e9;
-        --quiet: #aab1a5;
-        --line: rgba(238, 241, 233, 0.13);
-        --accent: #9bda53;
-        --accent-soft: rgba(155, 218, 83, 0.14);
-        --blue: #7ba4ff;
-        --shadow: none;
+        --background: #171717;
+        --text: #eeeeee;
+        --muted: #aaaaaa;
+        --line: #3b3b3b;
+        --link: #8ab4f8;
+        --table-header: #222222;
       }
     }
 
@@ -38,130 +32,61 @@
       box-sizing: border-box;
     }
 
-    html {
-      scroll-behavior: smooth;
-    }
-
     body {
       margin: 0;
-      background:
-        radial-gradient(circle at 88% 2%, var(--accent-soft), transparent 28rem),
-        var(--canvas);
-      color: var(--ink);
+      background: var(--background);
+      color: var(--text);
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans",
         "Yu Gothic UI", "Yu Gothic", sans-serif;
-      line-height: 1.75;
-      letter-spacing: 0.01em;
+      font-size: 16px;
+      line-height: 1.7;
     }
 
     a {
-      color: var(--blue);
-      text-underline-offset: 0.2em;
+      color: var(--link);
+      text-underline-offset: 2px;
     }
 
     .page {
-      width: min(100% - 32px, 900px);
+      width: min(100% - 40px, 760px);
       margin: 0 auto;
-      padding: 46px 0 72px;
-    }
-
-    .hero {
-      padding: 34px;
-      border: 1px solid var(--line);
-      border-radius: 28px;
-      background: color-mix(in srgb, var(--paper) 94%, transparent);
-      box-shadow: var(--shadow);
-    }
-
-    .eyebrow {
-      margin: 0 0 6px;
-      color: var(--quiet);
-      font-size: 0.78rem;
-      font-weight: 750;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
+      padding: 64px 0 32px;
     }
 
     h1 {
       margin: 0;
-      font-size: clamp(2rem, 7vw, 3.8rem);
-      line-height: 1.06;
-      letter-spacing: -0.045em;
+      font-size: 1.75rem;
+      line-height: 1.4;
     }
 
-    .lead {
-      max-width: 690px;
-      margin: 20px 0 0;
-      color: var(--quiet);
-      font-size: 1.04rem;
-    }
-
-    .meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 24px;
-    }
-
-    .tag {
-      display: inline-flex;
-      align-items: center;
-      min-height: 34px;
-      padding: 6px 12px;
-      border: 1px solid var(--line);
-      border-radius: 999px;
-      background: var(--accent-soft);
-      font-size: 0.84rem;
-      font-weight: 700;
-    }
-
-    nav {
-      display: flex;
-      gap: 10px;
-      margin: 18px 0 0;
-    }
-
-    nav a {
-      padding: 7px 12px;
-      border: 1px solid var(--line);
-      border-radius: 999px;
-      color: var(--ink);
-      font-size: 0.86rem;
-      font-weight: 700;
-      text-decoration: none;
+    header p {
+      margin: 8px 0 0;
+      color: var(--muted);
     }
 
     article {
-      margin-top: 22px;
-      padding: 34px;
-      border: 1px solid var(--line);
-      border-radius: 28px;
-      background: var(--paper);
-      box-shadow: var(--shadow);
-    }
-
-    article + article {
-      margin-top: 26px;
+      margin-top: 48px;
     }
 
     h2 {
-      margin: 0 0 24px;
-      font-size: 1.55rem;
-      letter-spacing: -0.02em;
+      margin: 0 0 8px;
+      font-size: 1.35rem;
     }
 
     h3 {
-      margin: 34px 0 10px;
-      font-size: 1.08rem;
+      margin: 40px 0 8px;
+      font-size: 1.05rem;
     }
 
-    h3:first-of-type {
+    .updated {
       margin-top: 0;
+      color: var(--muted);
+      font-size: 0.9rem;
     }
 
     p,
     ul {
-      margin: 10px 0;
+      margin: 12px 0;
     }
 
     li + li {
@@ -169,18 +94,15 @@
     }
 
     .summary {
-      margin: 18px 0 30px;
-      padding: 17px 18px;
-      border-left: 4px solid var(--accent);
-      border-radius: 0 14px 14px 0;
-      background: var(--accent-soft);
+      margin: 28px 0 40px;
+      padding: 16px 0;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
     }
 
     .table-wrap {
       overflow-x: auto;
-      margin: 16px 0;
-      border: 1px solid var(--line);
-      border-radius: 16px;
+      margin: 20px 0;
     }
 
     table {
@@ -192,65 +114,71 @@
 
     th,
     td {
-      padding: 14px 15px;
-      border-bottom: 1px solid var(--line);
+      padding: 12px;
+      border: 1px solid var(--line);
       text-align: left;
       vertical-align: top;
     }
 
     th {
-      background: var(--accent-soft);
-      font-size: 0.82rem;
-    }
-
-    tr:last-child td {
-      border-bottom: 0;
+      background: var(--table-header);
+      font-size: 0.85rem;
     }
 
     footer {
-      padding: 28px 8px 0;
-      color: var(--quiet);
-      font-size: 0.82rem;
-      text-align: center;
+      margin-top: 64px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    .language-switcher {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .language-switcher button {
+      padding: 0;
+      border: 0;
+      background: none;
+      color: var(--link);
+      font: inherit;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      cursor: pointer;
+    }
+
+    .language-switcher button[aria-pressed="true"] {
+      color: var(--text);
+      font-weight: 600;
+      text-decoration: none;
+      cursor: default;
+    }
+
+    footer p {
+      margin: 0;
     }
 
     @media (max-width: 620px) {
       .page {
-        width: min(100% - 20px, 900px);
-        padding-top: 18px;
-      }
-
-      .hero,
-      article {
-        padding: 24px 20px;
-        border-radius: 22px;
+        width: min(100% - 32px, 760px);
+        padding-top: 40px;
       }
     }
   </style>
 </head>
 <body>
   <main class="page">
-    <header class="hero">
-      <p class="eyebrow">Stuudy for iOS</p>
-      <h1>Privacy Policy</h1>
-      <p class="lead">
-        Stuudyが取り扱う情報、保存場所、iCloud同期、端末の権限および外部サービスについて説明します。
-      </p>
-      <div class="meta" aria-label="概要">
-        <span class="tag">広告なし</span>
-        <span class="tag">アクセス解析なし</span>
-        <span class="tag">トラッキングなし</span>
-        <span class="tag">アカウント登録なし</span>
-      </div>
-      <nav aria-label="Language">
-        <a href="#japanese" lang="ja">日本語</a>
-        <a href="#english" lang="en">English</a>
-      </nav>
+    <header>
+      <h1>Stuudy</h1>
+      <p data-header-description>プライバシーポリシー</p>
     </header>
 
-    <article id="japanese" lang="ja">
+    <article id="japanese" lang="ja" data-language="ja">
       <h2>Stuudy プライバシーポリシー</h2>
-      <p><strong>発効日・最終更新日：2026年6月19日</strong></p>
+      <p class="updated">発効日・最終更新日：2026年6月19日</p>
       <div class="summary">
         Stuudyは、通常のアプリ利用において、開発者のサーバーへ利用者のデータを送信しません。
         学習データは端末内に保存され、利用者がiCloud同期を有効にした場合に限り、利用者自身のiCloudへ同期されます。
@@ -393,9 +321,9 @@
       <p>運営者：Stuudy開発者（GitHub: <a href="https://github.com/nixtusi" rel="noopener noreferrer">nixtusi</a>）</p>
     </article>
 
-    <article id="english" lang="en">
+    <article id="english" lang="en" data-language="en" hidden>
       <h2>Stuudy Privacy Policy</h2>
-      <p><strong>Effective and last updated: June 19, 2026</strong></p>
+      <p class="updated">Effective and last updated: June 19, 2026</p>
       <div class="summary">
         During normal use, Stuudy does not send user data to a server operated by the developer.
         Study data is stored on the device and is synced to the user's own iCloud only when the user enables iCloud Sync.
@@ -539,8 +467,87 @@
     </article>
 
     <footer>
-      © 2026 Stuudy developer. This page does not use cookies, analytics, or external scripts.
+      <nav class="language-switcher" aria-label="言語 / Language">
+        <button type="button" data-set-language="ja" aria-pressed="true">日本語</button>
+        <button type="button" data-set-language="en" aria-pressed="false">English</button>
+      </nav>
+      <p data-footer-copy>© 2026 Stuudy developer. このページではCookie、アクセス解析、外部スクリプトを使用していません。</p>
     </footer>
   </main>
+  <script>
+    (() => {
+      const content = {
+        ja: {
+          title: "Stuudy プライバシーポリシー",
+          metaDescription: "Stuudyのプライバシーポリシー。アプリが取り扱うデータ、iCloud同期、権限、外部サービスについて説明します。",
+          description: "プライバシーポリシー",
+          footer: "© 2026 Stuudy developer. このページではCookie、アクセス解析、外部スクリプトを使用していません。"
+        },
+        en: {
+          title: "Stuudy Privacy Policy",
+          metaDescription: "The Stuudy Privacy Policy explains how the app handles data, iCloud Sync, device permissions, and external services.",
+          description: "Privacy Policy",
+          footer: "© 2026 Stuudy developer. This page does not use cookies, analytics, or external scripts."
+        }
+      };
+
+      const articles = document.querySelectorAll("[data-language]");
+      const buttons = document.querySelectorAll("[data-set-language]");
+      const description = document.querySelector("[data-header-description]");
+      const footerCopy = document.querySelector("[data-footer-copy]");
+      const metaDescription = document.querySelector('meta[name="description"]');
+
+      function setLanguage(language, updateUrl = true) {
+        const selected = language === "en" ? "en" : "ja";
+
+        articles.forEach((article) => {
+          article.hidden = article.dataset.language !== selected;
+        });
+
+        buttons.forEach((button) => {
+          button.setAttribute(
+            "aria-pressed",
+            String(button.dataset.setLanguage === selected)
+          );
+        });
+
+        document.documentElement.lang = selected;
+        document.title = content[selected].title;
+        metaDescription.content = content[selected].metaDescription;
+        description.textContent = content[selected].description;
+        footerCopy.textContent = content[selected].footer;
+
+        try {
+          localStorage.setItem("stuudy-policy-language", selected);
+        } catch {
+          // The language switch still works when storage is unavailable.
+        }
+
+        if (updateUrl) {
+          history.replaceState(null, "", `#${selected}`);
+        }
+      }
+
+      buttons.forEach((button) => {
+        button.addEventListener("click", () => {
+          setLanguage(button.dataset.setLanguage);
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      });
+
+      let initialLanguage =
+        location.hash === "#en" || location.hash === "#english" ? "en" : "ja";
+      if (!location.hash) {
+        try {
+          initialLanguage =
+            localStorage.getItem("stuudy-policy-language") === "en" ? "en" : "ja";
+        } catch {
+          initialLanguage = "ja";
+        }
+      }
+
+      setLanguage(initialLanguage, false);
+    })();
+  </script>
 </body>
 </html>
